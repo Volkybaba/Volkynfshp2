@@ -296,4 +296,4 @@ Generates `3DS Files/NFSHP2-3DS.3dsx` and `NFSHP2-3DS.cia`.
 ## License
 
 This project is licensed under the **GNU General Public License v3.0** (`LICENSE`).  
-*Need for Speed* and *Need for Speed: Hot Pursuit 2* are registered trademarks of Electronic Arts Inc. This fan-made open-source port is not affiliated with, authorized, or endorsed by Electronic Arts. No copyrighted assets or proprietary binaries are included.
+*Need for Speed* and *Need for Speed: Hot Pursuit 2* are registered trademarks of Electronic Arts Inc. This fan-made open-source port is not affiliated with, authorized, or endorsed by Electronic Arts. No copyrighted assets or proprietary binaries are included...
