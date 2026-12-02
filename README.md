@@ -36,8 +36,7 @@ This fork is maintained by Volkybaba for the Anbernic **RG353V** (dArkOS) and Vo
 
 ## Bu Fork'ta Neler Yeni (Volkynfshp2)
 
-**Not:** Bu depoda v59 var. v63'e kadar yapılan değişiklikler ayrıca güncellenecek.
-
+**Not:** Bu depoda v63 var.
 Bu fork, Volkybaba tarafından Anbernic **RG353V** (dArkOS) ve Volkyport için hazırlanmıştır. Upstream NFSHP2-R36S portunu temel alır, orijinalinden farkları şunlardır:
 
 ### RG353V & Volkyport
@@ -66,7 +65,7 @@ Bu fork, Volkybaba tarafından Anbernic **RG353V** (dArkOS) ve Volkyport için h
 
 ## Novedades de este fork (Volkynfshp2)
 
-**Nota:** Este repositorio contiene la v59. Los cambios hasta la v63 se actualizarán por separado.
+**Nota:** Este repositorio contiene la v63.
 
 Este fork es mantenido por Volkybaba para la Anbernic **RG353V** (dArkOS) y Volkyport. Se basa en el port upstream NFSHP2-R36S, con los siguientes cambios respecto al original:
 
