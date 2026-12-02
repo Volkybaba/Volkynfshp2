@@ -6,7 +6,7 @@ It is the PS2 game itself, not an emulator or a remake: the code was reverse-eng
 
 ## What's New in This Fork (Volkynfshp2)
 
-**Note:** This repository contains v59. Changes made up to v63 will be updated separately.
+**Note:** This repository contains v63.
 
 This fork is maintained by Volkybaba for the Anbernic **RG353V** (dArkOS) and Volkyport. It is based on the upstream NFSHP2-R36S port, with the following changes from the original:
 
