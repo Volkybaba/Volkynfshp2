@@ -95,6 +95,126 @@ Este fork es mantenido por Volkybaba para la Anbernic **RG353V** (dArkOS) y Volk
 - Perfil totalmente desbloqueado incluido (todos los eventos, coches, pistas).
 - Dirección analógica (stick izquierdo) y gatillos para acelerar/frenar con SDL_GameController, más mapeo de mando RG353V.
 
+## Novidades deste fork (Volkynfshp2)
+
+**Nota:** Este repositório contém a v63.
+
+Este fork é mantido por Volkybaba para o Anbernic **RG353V** (dArkOS) e o Volkyport. É baseado no port upstream NFSHP2-R36S, com as seguintes mudanças em relação ao original:
+
+### RG353V & Volkyport
+- Funciona no Anbernic RG353V com dArkOS (ArkOS baseado em Debian).
+- Distribuído como o port **Volkynfshp2** para o Volkyport (programa próprio do Volkan).
+- Lançador e arquivos do port adaptados para o Volkyport (`Volkynfshp2.sh`, `nfshp2.gptk`).
+
+### Turco
+- Tradução completa para turco (menus, HUD, diálogos) em turco ASCII, sem diacríticos. O turco é o primeiro idioma.
+- O nome do jogador pode ser alterado editando o arquivo de configuração (`PlayerName=...`); não é necessário teclado no jogo.
+- 7 idiomas: turco (adicionado), inglês, francês, alemão, italiano, espanhol, sueco.
+
+### Correções e melhorias (até a v63)
+- Salvar/carregar corrigido (os saves agora carregam de forma confiável).
+- Atraso de música e efeitos sonoros corrigido.
+- Travamento ao sair da corrida e da demo corrigido.
+- Travamento do carro Cobra corrigido.
+- Checksum do replay corrigido; o cabeçalho do replay e Pausa → Opções agora mostram o nome do jogador corretamente.
+- Perda total de áudio no dArkOS corrigida.
+- Nomes da grade no jogo e nomes de jogador nas Opções ampliados para 12 caracteres.
+- O instalador agora encontra o disco HP2 correto quando há várias ISOs.
+- Jukebox personalizado (23 músicas: Pop, Rock, Techno) — privado, só para o Volkan; NÃO incluído na versão pública.
+- Ajuste de brilho na configuração.
+- Perfil totalmente desbloqueado incluído (todos os eventos, carros, pistas).
+- Direção analógica (analógico esquerdo) e gatilhos para acelerar/frear via SDL_GameController, além do mapeamento do controle do RG353V.
+
+## 此分支的新内容 (Volkynfshp2)
+
+**注意：** 此仓库包含 v63。
+
+此分支由 Volkybaba 为 Anbernic **RG353V**（dArkOS）和 Volkyport 维护。它基于上游的 NFSHP2-R36S 移植版，与原版相比有以下改动：
+
+### RG353V & Volkyport
+- 可在 Anbernic RG353V 上通过 dArkOS（基于 Debian 的 ArkOS）运行。
+- 作为 **Volkynfshp2** 移植版为 Volkyport 分发（Volkan 自己的程序）。
+- 启动器和移植版文件已为 Volkyport 适配（`Volkynfshp2.sh`、`nfshp2.gptk`）。
+
+### 土耳其语
+- 完整的土耳其语翻译（菜单、HUD、对话），使用 ASCII 土耳其语，无变音符号。土耳其语是第一语言。
+- 玩家名称可通过编辑配置文件（`PlayerName=...`）更改；不需要游戏内键盘。
+- 7 种语言：土耳其语（新增）、英语、法语、德语、意大利语、西班牙语、瑞典语。
+
+### 修复与改进（截至 v63）
+- 存档/读档已修复（存档现在可以可靠加载）。
+- 音乐和音效延迟已修复。
+- 退出比赛和演示时的崩溃已修复。
+- Cobra 汽车崩溃已修复。
+- 回放校验和已修复；回放标题和暂停 → 选项现在能正确显示玩家名称。
+- dArkOS 上的完全无声问题已修复。
+- 游戏内发车格名称和选项中的玩家名称已加宽到 12 个字符。
+- 当存在多个 ISO 时，安装程序现在能找到正确的 HP2 光盘。
+- 自定义点唱机（23 首歌曲：Pop、Rock、Techno）—— 私人使用，仅供 Volkan；不包含在公开版本中。
+- 配置中的亮度设置。
+- 包含完全解锁的存档（所有赛事、汽车、赛道）。
+- 通过 SDL_GameController 实现模拟转向（左摇杆）和油门/刹车扳机，以及 RG353V 手柄映射。
+
+## このフォークの新着情報 (Volkynfshp2)
+
+**注：** このリポジトリには v63 が含まれています。
+
+このフォークは Volkybaba が Anbernic **RG353V**（dArkOS）と Volkyport 向けにメンテナンスしています。アップストリームの NFSHP2-R36S ポートを基にしており、オリジナルからの変更点は以下のとおりです：
+
+### RG353V & Volkyport
+- Anbernic RG353V で dArkOS（Debian ベースの ArkOS）を使って動作します。
+- Volkyport 向けの **Volkynfshp2** ポートとして配布されます（Volkan 自身のプログラム）。
+- ランチャーとポートファイルは Volkyport 向けに適応されています（`Volkynfshp2.sh`、`nfshp2.gptk`）。
+
+### トルコ語
+- 完全なトルコ語翻訳（メニュー、HUD、ダイアログ）、ASCII トルコ語で発音区別符号なし。トルコ語が第一言語です。
+- プレイヤー名は設定ファイル（`PlayerName=...`）を編集して変更できます。ゲーム内キーボードは不要です。
+- 7 言語：トルコ語（追加）、英語、フランス語、ドイツ語、イタリア語、スペイン語、スウェーデン語。
+
+### 修正と改善（v63 まで）
+- セーブ/ロードを修正（セーブが確実に読み込まれるようになりました）。
+- 音楽と効果音の遅延を修正。
+- レース終了時とデモのクラッシュを修正。
+- Cobra 車のクラッシュを修正。
+- リプレイのチェックサムを修正。リプレイのヘッダーとポーズ → オプションにプレイヤー名が正しく表示されるようになりました。
+- dArkOS での音声完全喪失を修正。
+- ゲーム内のグリッド名とオプションのプレイヤー名を 12 文字に拡大。
+- 複数の ISO がある場合でも、インストーラーが正しい HP2 ディスクを見つけられるようになりました。
+- カスタムジュークボックス（23 曲：Pop、Rock、Techno）— プライベートで Volkan 専用。公開版には含まれていません。
+- 設定に明るさ調整を追加。
+- 完全にアンロックされたプロフィールを含みます（すべてのイベント、車、トラック）。
+- SDL_GameController によるアナログステアリング（左スティック）とアクセル/ブレーキ用トリガー、さらに RG353V ゲームパッドマッピング。
+
+## 이 포크의 새로운 점 (Volkynfshp2)
+
+**참고:** 이 저장소에는 v63이 들어 있습니다.
+
+이 포크는 Volkybaba가 Anbernic **RG353V**(dArkOS)와 Volkyport를 위해 유지 관리합니다. 업스트림 NFSHP2-R36S 포트를 기반으로 하며, 원본과의 차이점은 다음과 같습니다:
+
+### RG353V & Volkyport
+- Anbernic RG353V에서 dArkOS(Debian 기반 ArkOS)로 실행됩니다.
+- Volkyport용 **Volkynfshp2** 포트로 배포됩니다(Volkan의 자체 프로그램).
+- 런처와 포트 파일이 Volkyport에 맞게 조정되었습니다(`Volkynfshp2.sh`, `nfshp2.gptk`).
+
+### 터키어
+- 완전한 터키어 번역(메뉴, HUD, 대화), 발음 구별 기호 없는 ASCII 터키어. 터키어가 첫 번째 언어입니다.
+- 플레이어 이름은 설정 파일(`PlayerName=...`)을 편집해 바꿀 수 있습니다. 게임 내 키보드가 필요 없습니다.
+- 7개 언어: 터키어(추가됨), 영어, 프랑스어, 독일어, 이탈리아어, 스페인어, 스웨덴어.
+
+### 수정 및 개선(v63까지)
+- 저장/불러오기 수정(저장 데이터가 이제 안정적으로 불러와집니다).
+- 음악 및 효과음 지연 수정.
+- 레이스 종료 및 데모 충돌 수정.
+- Cobra 자동차 충돌 수정.
+- 리플레이 체크섬 수정. 리플레이 헤더와 일시정지 → 옵션에 플레이어 이름이 올바르게 표시됩니다.
+- dArkOS에서 소리가 완전히 사라지는 문제 수정.
+- 게임 내 그리드 이름과 옵션의 플레이어 이름을 12자로 확장.
+- ISO가 여러 개 있을 때 설치 프로그램이 올바른 HP2 디스크를 찾습니다.
+- 맞춤 주크박스(23곡: Pop, Rock, Techno) — 비공개, Volkan 전용. 공개 버전에는 포함되지 않았습니다.
+- 설정에 밝기 조정 추가.
+- 완전히 잠금 해제된 프로필 포함(모든 이벤트, 자동차, 트랙).
+- SDL_GameController를 통한 아날로그 조향(왼쪽 스틱)과 가속/제동 트리거, 그리고 RG353V 게임패드 매핑.
+
 ---
 
 ## Features
